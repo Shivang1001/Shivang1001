@@ -7,7 +7,7 @@ I build scalable machine learning systems, graph-based learning models, cloud-na
 - 🎓 **Education:** M.Tech in Computer Science & Engineering, **IIT Roorkee** | B.Tech in CSE (Cloud Computing), **Chandigarh University**
 - 💼 **Experience:** Former **Analyst at Axtria India**, delivering enterprise commercial analytics, data-driven decision models, and scalable workflows
 - 🔬 **Core Focus:** Algorithms & Data Structures, Graph Neural Networks (GNNs), Reinforcement Learning, Geospatial Analytics, and Distributed Systems
-- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/shivang-goel-b857a7230/) • [LeetCode](https://leetcode.com/u/shivanggoel1111/) • [Email](mailto:goelshivang123@gmail.com)
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/shivang-goel-b857a7230/) • [LeetCode](https://leetcode.com/u/shivanggoel1111/) • goelshivang123@gmail.com
 
 ---
 
