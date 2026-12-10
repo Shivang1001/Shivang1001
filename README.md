@@ -1,4 +1,4 @@
-### Hi, I'm Shivang 👋
+### Hi, I'm Shivang Goel 👋
 
 **M.Tech CSE Candidate at IIT Roorkee** | **Ex-Analyst at Axtria India**
 
@@ -7,7 +7,7 @@ I build scalable machine learning systems, graph-based learning models, cloud-na
 - 🎓 **Education:** M.Tech in Computer Science & Engineering, **IIT Roorkee** | B.Tech in CSE (Cloud Computing), **Chandigarh University**
 - 💼 **Experience:** Former **Analyst at Axtria India**, delivering enterprise commercial analytics, data-driven decision models, and scalable workflows
 - 🔬 **Core Focus:** Algorithms & Data Structures, Graph Neural Networks (GNNs), Reinforcement Learning, Geospatial Analytics, and Distributed Systems
-- 📫 **Connect:** [LinkedIn](https://linkedin.com/in/your-username) • [LeetCode](https://leetcode.com/your-username) • [Email](mailto:your.email@iitr.ac.in)
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/shivang-goel-b857a7230/) • [LeetCode](https://leetcode.com/u/shivanggoel1111/) • [Email](mailto:goelshivang123@gmail.com)
 
 ---
 
@@ -46,12 +46,3 @@ I build scalable machine learning systems, graph-based learning models, cloud-na
 > *Full-stack relational database and inventory management platform for real-time blood bank operations.*
 - Architected normalized relational schemas and transactional backend workflows to track blood group inventory, donor eligibility, hospital requests, and emergency dispatch.
 - **Stack:** `PHP` `MySQL` `SQL` `HTML/CSS` `JavaScript`
-
----
-
-### 📊 GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shivang1001&show_icons=true&theme=transparent&hide_border=true&title_color=2f81f7&icon_color=2f81f7&text_color=7d8590" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivang1001&layout=compact&theme=transparent&hide_border=true&title_color=2f81f7&text_color=7d8590" height="150" alt="Top Languages" />
-</p>
